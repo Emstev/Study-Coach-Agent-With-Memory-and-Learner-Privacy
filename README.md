@@ -6,9 +6,9 @@ Built as a Cloudboosta lab on **Amazon Bedrock AgentCore** (Runtime and Memory),
 
 ![Architecture](architecture.png)
 
-![Architecture](studycoachpage.png)
-
 ![Architecture](ananotes.png)
+
+![Architecture](studycoachpage.png)
 
 ![Architecture](preference.png)
 
